@@ -5,3 +5,4 @@
             titleColor = ContextCompat.getColor(applicationContext, R.color.colorPrimaryDark) // <--- Add any colors for title
 
         }
+
